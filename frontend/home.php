@@ -56,6 +56,7 @@ require_once __DIR__ . '/../backend/home.php';
 
         <h1><?= translator('home_recently_viewed') ?></h1>
 
+<div class="carousel-wrapper">
         <div class="carousel"> 
                 <?php foreach ($recently_viewed as $text): ?>
                     <div class="post">
@@ -79,7 +80,7 @@ require_once __DIR__ . '/../backend/home.php';
                 <?php endforeach; ?>
 
         </div>
-
+    </div>
 
 
         <h1><?= translator('home_explore_by') ?></h1>
@@ -114,8 +115,9 @@ require_once __DIR__ . '/../backend/home.php';
 
         <h1><?= translator('home_most_viewed') ?></h1>
 
+<div class="carousel-wrapper">
             <div class="carousel">
-
+          
                 <?php foreach ($most_viewed as $text): ?>
                    <div class="post">
                         <div class="img">
@@ -137,13 +139,15 @@ require_once __DIR__ . '/../backend/home.php';
                 <?php endforeach; ?>
 
             </div>
+</div>
 
 
 
 
         <h1><?= translator('home_most_favorited') ?></h1>
 
-            <div class="carousel">
+<div class="carousel-wrapper">
+        <div class="carousel">
 
                 <?php foreach ($most_favorited as $text): ?>
                    <div class="post">
@@ -162,14 +166,14 @@ require_once __DIR__ . '/../backend/home.php';
                         </div>
                     </div>
                 <?php endforeach; ?>
-
             </div>
-
+</div>
 
 
 
         <h1><?= translator('home_recently_published') ?></h1>
 
+<div class="carousel-wrapper">
             <div class="carousel">
 
                 <?php foreach ($recents as $text): ?>
@@ -213,6 +217,7 @@ require_once __DIR__ . '/../backend/home.php';
 
         <h1><?= translator('home_saved_texts') ?></h1>
 
+<div class="carousel-wrapper">
         <div class="carousel"> 
 
                     <div class="post">
@@ -259,6 +264,7 @@ require_once __DIR__ . '/../backend/home.php';
 
                     
         </div>
+</div>
 
 
 </main>

@@ -57,6 +57,31 @@ h1{
     font-family: var(--font2);
 }
 
+.carousel-wrapper {
+    position: relative;
+    margin: 2px 12px 24px;
+    isolation: isolate;
+}
+
+.carousel-wrapper::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 64px;
+    height: 92%;
+
+  background: linear-gradient(
+    to left,
+   rgba(239, 250, 253, 1) 0%,
+    rgba(239, 250, 253, 0.5) 80%,
+    transparent 100%
+);
+    pointer-events: none;
+    z-index: 3;
+}
+
+
 .carousel{
     max-width: 100%;
     margin: 2px 12px 24px 12px;
@@ -69,9 +94,9 @@ h1{
     scroll-behavior:smooth;
 
     scrollbar-width:thin;
-   scrollbar-color:var(--tertiary) var(--light);
+   scrollbar-color:var(--medium) var(--light);
+   
 }
-
 
 
 /* Categories Section (Fast Access) */
@@ -138,9 +163,18 @@ text-decoration: none;
     color: var(--light);
 }
 
+.Bsection .carousel-wrapper::after{
+  background: linear-gradient(
+    to left,
+    rgba(18, 21, 70, 1) 0%,
+    rgba(18, 21, 70, 0.5) 80%,
+    transparent 100%
+);
+}
+
 
 .Bsection .carousel{
-   scrollbar-color:var(--deeptert) var(--dark);
+   scrollbar-color:var(--backblue) var(--dark);
 }
 
 
