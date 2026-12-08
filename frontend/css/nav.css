@@ -11,6 +11,7 @@ height:72%;
 margin: 54px 0 0 0;
 }
 
+
 .navbt{
     width: 84%;
     height: 28px;
@@ -64,7 +65,7 @@ margin: 54px 0 0 0;
     width: 128px;
     padding: 12px;
     
-    margin: 96px 0 0 0;
+    margin: 72px 0 0 0;
     }
     
     .navbt{
@@ -87,17 +88,14 @@ margin: 54px 0 0 0;
     }
     
     
-     main{
+     
+/*!! Pàdding*/
+    main{
             box-sizing: border-box;
             width: 100%;
         padding-left:152px;
             
         }
-
-
-
-
-
 
 
     }

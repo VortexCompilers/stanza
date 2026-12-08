@@ -73,8 +73,8 @@ h1{
 
   background: linear-gradient(
     to left,
-   rgba(239, 250, 253, 1) 0%,
-    rgba(239, 250, 253, 0.5) 80%,
+   rgba(239, 250, 253, 0.95) 0%,
+    rgba(239, 250, 253, 0.5) 50%,
     transparent 100%
 );
     pointer-events: none;
@@ -84,7 +84,7 @@ h1{
 
 .carousel{
     max-width: 100%;
-    margin: 2px 12px 24px 12px;
+    margin: 2px 12px 24px 4px;
 
     display: flex;
     gap: 8px;
@@ -166,8 +166,8 @@ text-decoration: none;
 .Bsection .carousel-wrapper::after{
   background: linear-gradient(
     to left,
-    rgba(18, 21, 70, 1) 0%,
-    rgba(18, 21, 70, 0.5) 80%,
+    rgba(18, 21, 70, 0.95) 10%,
+    rgba(18, 21, 70, 0.5) 50%,
     transparent 100%
 );
 }

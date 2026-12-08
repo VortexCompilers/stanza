@@ -134,7 +134,8 @@ header .bup .pfp{
 }
 
 
-/* Main Padding */
+
+/*!!!!! Main Padding */
 main{
     padding-top: 54px;
     padding-bottom: 0;
@@ -144,16 +145,26 @@ main{
 
 
 @media (min-width: 800px)
-{   
-    header{height: 96px;}
+{    main{
+    box-sizing: border-box;
+    width: 100%;
+    padding-top: 72px;
+
+    }
+  /*!!!*/
+    header{height: 72px;}
+
+
+
+
 
     #feather {
-    width: 48px;
-    height: 48px;
+    width: 40px;
+    height: 40px;
     }
     #stanzalogo{
-    width: 132px;
-    height: 36px;
+    width: 120px;
+    height: 32px;
     }
 
     header .bup button,  .menugrid{
@@ -163,16 +174,10 @@ main{
     header .bup{margin-right: 36px;}
 
     header .bup .pfp{   
-        width: 64px;
-        height: 64px;
-    }
-    main{
-    box-sizing: border-box;
-    width: 100%;
-    padding-top: 96px;
-
+        width: 54px;
+        height: 54px;
     }
 
-
+  
 
 }
