@@ -59,8 +59,8 @@ require_once __DIR__ . '/../backend/catalog.php';
           <div class="filterpop">
           <h1><?= translator('catalog_filter_title') ?></h1>
 
-
-          <h2><?= translator('catalog_sort_by') ?></h2>
+            <div class="filtercontent">
+              <h2><?= translator('catalog_sort_by') ?></h2>
                 <div class="stsbox">
                   <div class="rdbt">
                         <input type="radio" name="order" id="recent" value="recent" <?= $order === 'recent' ? 'checked' : '' ?>>
@@ -104,6 +104,7 @@ require_once __DIR__ . '/../backend/catalog.php';
                     <?php endforeach; ?>
                   </div>
               </div>
+            </div>
 
           </div>
 

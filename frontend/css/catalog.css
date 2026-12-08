@@ -20,6 +20,8 @@ body{
 }
 
 .filtersec{
+ 
+
 width: 100%;
 height: 52px;
 background-color: var(--backblue);
@@ -41,6 +43,7 @@ align-content: center;
 
 
 .filtersec a{
+
  font-size: 12px;
     font-family: var(--font1);
     color: var(--light);
@@ -65,33 +68,38 @@ align-content: center;
 }
 
 
-
 /* Pop up */
 .filterpop{
     z-index: 8;
-    display: block;
-    width: min(280px, calc(100vw - 72px));
+    display: none;
+    width: 100%;
     max-height: min(520px, calc(100vh - 150px));
     overflow-y: auto;
-    padding: 4px;
-    position: absolute;
+    position:absolute;
 
-    top: 112px;
-    right: 0;
-    margin: 0 4px;
+    margin: 0;
+    bottom: 0;
 
     background:var(--primary);
-    border: 3px solid var(--medium);
-    border-radius: 6px;
+    border-top: 3px solid var(--medium);
+    border-radius: 32px 32px 0 0;
+    box-shadow: 0px -24px 48px var(--dark);
     box-sizing: border-box;
+
 }
 
 .filterpop h1{
-    font-size: 18px;
+    font-size: 22px;
     font-family: var(--font2);
 
-    margin: 0;
+    margin: 8px 16px;
     color:var(--dark);
+}
+
+.filtercontent{
+    width: 96%;
+    margin: 0 auto 16px auto;
+
 }
 
 .filterpop h2{
@@ -109,7 +117,7 @@ align-content: center;
     margin: 0;
 
     background-color:var(--secondary);
-    border: 2px solid var(--medium);
+    border: 1px solid var(--medium);
     border-radius: 6px;
     box-sizing: border-box;
 }
@@ -149,7 +157,7 @@ align-content: center;
 }
 
 .tagbox{
-    max-height: 180px;
+    max-height: 120px;
     overflow-y: auto;
     scrollbar-width: none;
     border-radius: 6px;
@@ -165,14 +173,34 @@ align-content: center;
 
 
 
+/* no user select highlight*/
+.filtersec a, .filtersec button, .filtersec form{
+    -webkit-user-select: none;
+    -ms-user-select: none; 
+    user-select: none; 
+}
+
+
 @media (min-width: 800px)
 {   
 
     .filterpop{
-        top: 150px;
-        left: 60%;
+        top: 128px;
+        left: 64%;
+
+        width: 540px;
+        border: 2px var(--medium) solid;
+        box-shadow: none;
     }
     .filterpop h2{
         margin: 8px 0 2px 4px;
     }
+
+    
+    .rdbt label:hover{
+        background-color: var(--deep);
+    }
+
+
+
 }
