@@ -22,19 +22,19 @@ margin: 54px 0 0 0;
     font-size: 22px;
 
     border-radius: 2px;
-    border: 1px double var(--dark);
-    border-left: 4px solid var(--deep);
-    background-color: rgba(30, 51, 114, 0.239);
+    border: 1px double var(--fontcolor-600);
+    border-left: 4px solid var(--fontcolor-300);
+    background-color:var(--blue-600);
 
     font-family: var(--font2);
 }
-    .navbt:hover{ background-color: rgb(30, 51, 114);}
+    .navbt:hover{ background-color: var(--blue-500);}
 
 
     nav a {
         margin: 0;
         text-decoration: none; 
-        color: var(--light);
+        color: var(--fontcolor-100);
     }
 
 
@@ -46,11 +46,11 @@ margin: 54px 0 0 0;
          height: 32px;
           font-size: 24px;
         font-weight: bold;
-        background-color: var(--tertiary);
+        background-color: var(--tertiary-300);
         border: none;
          }
     nav a:first-child .navbt:hover{
-        background-color: var(--deeptert);
+        background-color: var(--tertiary-400);
     }
 
     nav br{

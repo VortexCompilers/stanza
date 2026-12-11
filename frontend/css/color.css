@@ -22,24 +22,71 @@
 
 :root{
     /* Base Colors */
-    --primary: rgb(239, 250, 253);
+    --primary:#effafd;
     --secondary:linear-gradient(90deg, rgb(19, 22, 68) 0%, rgb(18, 21, 70) 50%, rgb(15, 19, 62) 100%);
+    
     --tertiary: rgb(0, 164, 255);
+    --deeptert: rgb(0, 122, 187);
+
+
 
     /* Texts / Borders*/
     --light:aliceblue;
     --medium:lightsteelblue;
     --deep:slategrey;
     --dark:rgb(12, 12, 52);
+
     
+    --fontcolor-100:#edf7ff;
+    --fontcolor-200:#b0c4de;
+    --fontcolor-300:#7d7fad;
+    --fontcolor-400:#51517d;
+    --fontcolor-500:#2d2d5d;
+    --fontcolor-600:#171744;
+    --fontcolor-700:#0a0a33;
+
+    --tertiary-100: #a0deff;
+    --tertiary-200: #50c2ff;
+    --tertiary-300: #00a6ff;
+    --tertiary-400: #007abb;
+    --tertiary-500: #005a8a;
+    --tertiary-600: #00344f;
+    --tertiary-700: #001c2b;
+
+    --blue-100:#d3dcff;
+    --blue-200:#8d9be0;
+    --blue-300:#6771de;
+    --blue-400:#464cc2;
+    --blue-500:#293091;
+    --blue-600:#201e64;
+    --blue-700:#080730;
+
+
+
+    --purple-100:#e3c0ff;
+    --purple-200:#c881ff;
+    --purple-300:#a530ff;
+    --purple-400:#8200e5;
+    --purple-500:#6000ae;
+    --purple-600:#400071;
+    --purple-700:#250044;
+
+    --beige-100:#fffce8;
+    --beige-200:#ede49c;
+    --beige-300:#d4c65e;
+    --beige-400:#b7ac58;
+    --beige-500:#948b48;
+    --beige-600:#44412d;
+    --beige-700:#232116;
+
+       
+
+
 
     /* Backgrounds */
-    --backblue:rgb(25, 22, 109);
+    --backblue:#19166d;
     --backlightblue:linear-gradient(145deg, rgb(25, 22, 109) 0%, rgba(0, 164, 255, 1) 100%);
     --backTertblue:rgb(18, 21, 70);
-
-    --deeptert: rgb(4, 114, 172);
-
 
     /* Fonts */
     --font1:"Nunito", sans-serif;

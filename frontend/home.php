@@ -48,10 +48,12 @@ require_once __DIR__ . '/../backend/home.php';
 
 <main>
 
+<div class="searchsec">
 <form action="search.php" class="search">
      <input type="search" placeholder="<?= translator('home_search_placeholder') ?>" name="search">
        <button type="submit"><?= translator('action_search') ?></button>
     </form>
+</div>
 
 
         <h1><?= translator('home_recently_viewed') ?></h1>
@@ -110,12 +112,9 @@ require_once __DIR__ . '/../backend/home.php';
         <div class="Bsection">
         <p>STANZA <span style="color: var(--tertiary); font-weight: normal;"><?= translator('home_tops') ?></span></p>
 
-
-
-
         <h1><?= translator('home_most_viewed') ?></h1>
 
-<div class="carousel-wrapper">
+        <div class="carousel-wrapper">
             <div class="carousel">
           
                 <?php foreach ($most_viewed as $text): ?>
@@ -139,7 +138,7 @@ require_once __DIR__ . '/../backend/home.php';
                 <?php endforeach; ?>
 
             </div>
-</div>
+    </div>
 
 
 
@@ -173,7 +172,7 @@ require_once __DIR__ . '/../backend/home.php';
 
         <h1><?= translator('home_recently_published') ?></h1>
 
-<div class="carousel-wrapper">
+        <div class="carousel-wrapper">
             <div class="carousel">
 
                 <?php foreach ($recents as $text): ?>
@@ -198,6 +197,7 @@ require_once __DIR__ . '/../backend/home.php';
 
             </div>
         </div>
+</div>
 
 
 
@@ -214,8 +214,7 @@ require_once __DIR__ . '/../backend/home.php';
 
 
 
-
-        <h1><?= translator('home_saved_texts') ?></h1>
+    <h1><?= translator('home_saved_texts') ?></h1>
 
 <div class="carousel-wrapper">
         <div class="carousel"> 

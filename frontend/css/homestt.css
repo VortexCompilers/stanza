@@ -1,45 +1,51 @@
 body{
-background: var(--primary);
-margin: 0;
+background-color: var(--primary);
 }
-
 
 
 /* Mobile Search */
+.searchsec{
+margin: 8px;
+}
 
 .search{
-    width: auto;
-    margin: 16px 10px;
-
     font-family: var(--font1);
+    width: 98%;
+    margin: 0 auto;
+    display: flex;
+    gap: 8px;
+    justify-content: space-between;
 }
 
-input[type="search"]{
-    width: 82%;
+
+.searchsec input[type="search"]{
+    width: 84%;
     height: 32px;
     padding: 0 8px;
-    border: 2px solid var(--tertiary);
-    border-radius: 18px;
+    border: 2px solid var(--fontcolor-200);
+    border-radius: 4px;
 }
 
-input[type="search"]:focus{
+.searchsec input[type="search"]:focus{
     outline:none;
-    border-color: var(--deeptert);
+    border-color: var(--tertiary-300);
 }
 
 
-button[type="submit"]{
-    
-      height: 32px;
-      font-size: 14px;
+.searchsec button[type="submit"]{
+    width:16%;
+    height: 32px;
+    padding: 2px;
+    font-size: 14px;
+    font-weight: bold;
     color: aliceblue;
-      background-color:  var(--tertiary);
+    background-color:  var(--tertiary-300);
     border: 0px;
     border-radius: 4px;
 }
 
-button[type="submit"]:hover{
-    background-color: var(--deeptert);
+.searchsec button[type="submit"]:hover{
+    background-color: var(--tertiary-400);
     cursor: pointer;
 }
 
@@ -52,7 +58,7 @@ h1{
     margin: 4px 0 4px 18px;
     font-size: 16px;
     font-weight: 100;
-    color: var(--deep);
+    color: var(--fontcolor-400);
 
     font-family: var(--font2);
 }
@@ -94,7 +100,7 @@ h1{
     scroll-behavior:smooth;
 
     scrollbar-width:thin;
-   scrollbar-color:var(--medium) var(--light);
+   scrollbar-color:var(--fontcolor-200) var(--fontcolor-100);
    
 }
 
@@ -116,7 +122,7 @@ background-color:cornflowerblue;
 
 
 }
-.card h1, a{color: var(--light);}
+.card h1, a{color: var(--fontcolor-100);}
 .card h1{
     font-family: var(--font2);
     font-weight: 400;
@@ -124,7 +130,7 @@ background-color:cornflowerblue;
 
 .card a{
 margin: 0 0 0 auto;
-background-color: var(--dark);
+background-color: var(--fontcolor-600);
 opacity: 24%;
 width: 50%;
 padding:10px;
@@ -149,18 +155,18 @@ text-decoration: none;
 }
 
 .Bsection .info a{
-    color: var(--light);
+    color: var(--fontcolor-100);
 }
 
 .Bsection p {
-     color: var(--light);
+     color: var(--fontcolor-100);
     margin: 6px 14px;
     font-size: 22px;
     font-weight: bold;
 }
-.Bsection h1{font-style: italic; color: var(--medium); }
+.Bsection h1{font-style: italic; color: var(--fontcolor-200); }
 .Bsection .info button{
-    color: var(--light);
+    color: var(--fontcolor-100);
 }
 
 .Bsection .carousel-wrapper::after{
@@ -174,31 +180,43 @@ text-decoration: none;
 
 
 .Bsection .carousel{
-   scrollbar-color:var(--backblue) var(--dark);
+   scrollbar-color:var(--backblue) var(--fontcolor-600);
 }
 
 
 @media (min-width: 800px)
 {   
-h1{
-    font-size: 20px;
-}
+    .searchsec{
+        margin: 16px 0;
+        width: 96%;
+    }
 
-.Csection{
-    display: flex;
-    margin: 0px 6px;
-}
-.card{
-    margin: 12px 6px;
-    width: 30%;
-    height: 48px;
-}
-.card h1{margin-top: 4px;}
+    .searchsec input[type="search"]{
+        width: 94%;
+    }
+    .searchsec button[type="submit"]{
+        width: 6%;
+    }
 
-.Bsection p{
-    font-size: 32px;
-    margin: 6px 0 20px 20px;
-}
+    h1{
+        font-size: 20px;
+    }
+
+    .Csection{
+        display: flex;
+        margin: 0px 6px;
+    }
+    .card{
+        margin: 12px 6px;
+        width: 30%;
+        height: 48px;
+    }
+    .card h1{margin-top: 4px;}
+
+    .Bsection p{
+        font-size: 32px;
+        margin: 6px 0 20px 20px;
+    }
 
 
 

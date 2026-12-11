@@ -3,25 +3,24 @@
 
 
 section{  
-   display: flex;
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 8px;
-
     margin: 8px;
 }
 
 .post{
-background-color: rgba(235, 235, 235, 10%);
-border: solid 3px rgba(193, 188, 188, 0.32);
-border-radius: 12px;
+    background-color: rgba(235, 235, 235, 10%);
+    border: solid 3px rgba(193, 188, 188, 0.32);
+    border-radius: 12px;
 
-height: 104px;
-width: 160px;
+    height: 104px;
+    width: 160px;
 
-display: flex;
- flex: 0 0 auto;
- justify-content: space-around;
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-around;
 }
 
 .post a, .post h2, .post h3{
@@ -31,7 +30,7 @@ display: flex;
 
 .post .img {
     position: relative;
-   width: 38%;
+    width: 38%;
     height: 92%;
     align-content: center;
     margin: 3.2px;
@@ -59,7 +58,7 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
     font-size: 14px; 
     text-decoration: none;
 
-    color:var(--dark); 
+    color:var(--fontcolor-600); 
     word-break: break-word;
 
     overflow:hidden;
@@ -74,7 +73,7 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
 
 .post h2, .post h3
 {   font-size: 12px; 
-    color: var(--deep); 
+    color: var(--fontcolor-300); 
 }
 .post h2, .post h3{margin: 0;}
 .post h3{font-weight: 400;}
@@ -88,10 +87,6 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
  
 }
 .post .info button{
-    -webkit-user-select: none;
-    -ms-user-select: none; 
-    user-select: none; 
-
     width: 24px;
     height: 26px;
     margin: 2px 0 2px auto;
@@ -101,6 +96,12 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
     background-color: rgba(235, 235, 235, 10%);
     border:solid 3px rgba(164, 163, 163, 0.2);
     border-radius: 2px 2px 8px 2px;
+}
+
+.post .info button, .post .img img{
+    -webkit-user-select: none;
+    -ms-user-select: none; 
+    user-select: none; 
 }
 
 
@@ -154,20 +155,20 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
 /* Hover Interaction */
 .post:hover{
     cursor:default;
-    border-color: var(--medium);
+    border-color: var(--fontcolor-200);
     transition: 120ms;
     scale: 1.01;
     background-color: rgba(235, 235, 235, 18%);
 
-    box-shadow: 1.2px 1.2px 6px 2.6px rgba(18, 91, 116, 0.2);
+    box-shadow: 1.2px 1.2px 6px 2.6px rgba(18, 91, 116, 0.1);
 }
 
 
 .post:hover .img img{
-   outline-color: var(--medium);
+   outline-color: var(--fontcolor-200);
 }
 .Bsection .post:hover .img img{
-   outline-color: var(--deep);
+   outline-color: var(--fontcolor-300);
 }
 
 .post a:hover{
@@ -176,7 +177,8 @@ outline: 2px solid  rgba(193, 188, 188, 0.32);
 
 .info button:hover{
     cursor: pointer;
-    border-color: var(--medium);
+    text-decoration: underline;
+    border-color: var(--fontcolor-200);
 }
 
 

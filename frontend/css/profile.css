@@ -12,14 +12,14 @@ background-color: var(--primary);
     height: 144px;
     margin: 0;
  
-    background:var(--backblue);
+    background:var(--blue-500);
 align-content: center;
 }
 
 .pfp{
     width: 64px;
     height: 64px;
-    background-color: aquamarine;
+    background-color: var(--purple-300);
     border-radius: 100%;
 }
 
@@ -32,7 +32,7 @@ align-content: center;
 
 .userinfo{
 margin: 0 12px;
-color: var(--light);
+color: var(--fontcolor-100);
 }
 .userinfo h1, .userinfo h2{
     margin: 0;
@@ -54,7 +54,7 @@ color: var(--light);
 
 
 .botinf{
-    color: var(--light);
+    color: var(--fontcolor-100);
     display: flex;
    
     gap: 6px;
@@ -91,7 +91,7 @@ width: 20%;
     font-size: 16px;
     font-weight: 100;
     font-family: var(--font2);
-    color: var(--deep);
+    color: var(--fontcolor-300);
 
     width: 64%;
 }

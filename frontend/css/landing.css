@@ -30,7 +30,7 @@ padding: 16px 0;
 .hero-1 .hero-texts{
     width: 80%;
     margin: 16px auto;
-    color: var(--dark);
+    color: var(--fontcolor-600);
 }
 
 .hero-1 h1{
@@ -87,7 +87,7 @@ object-fit: contain;
     font-family: var(--font1);
     font-size: 24px;
     font-weight: 600;
-    color: var(--light);
+    color: var(--fontcolor-100);
     margin: 0;
 }
 
@@ -107,19 +107,19 @@ object-fit: contain;
     margin: 0 auto;
     padding: 13px 34px;
 
-    color: var(--white);
+    color: var(--fontcolor-100);
     font-family: var(--font1);
     font-size: 16px;
     font-weight: 700;
 
-    background-color: var(--tertiary);
+    background-color: var(--tertiary-300);
     border: none;
     border-radius: 64px;
     cursor: pointer;
 }
 
 .bts-sec button:hover{
-    background-color: var(--deeptert);
+    background-color: var(--tertiary-400);
 }
 
 .bts-sec a{
@@ -127,7 +127,7 @@ object-fit: contain;
     justify-self: center;
     margin: 18px auto 0 auto;
 
-    color: var(--tertiary);
+    color: var(--tertiary-300);
     font-family: var(--font1);
     font-size: 14px;
     font-weight: 600;
@@ -136,7 +136,7 @@ object-fit: contain;
 }
 
 .bts-sec a:hover{
-    color: var(--deeptert);
+    color: var(--tertiary-400);
     text-decoration: underline;
 }
 

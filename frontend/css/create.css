@@ -14,12 +14,12 @@ form{
 main h1{
     margin: 18px 0 6px 24px;
     font-family: var(--font2);
-    color: var(--light);
+    color: var(--fontcolor-100);
 }
 
 .cblock{
 background: var(--secondary);
-border: 2px solid var(--deep);
+border: 2px solid var(--fontcolor-300);
 border-radius: 10px;
 
 width: 94%;
@@ -37,7 +37,7 @@ padding: 12px;
 
     font-family: var(--font2);
     font-size: 20px;
-    color: var(--light);
+    color: var(--fontcolor-100);
 
     margin:10px 0px 4px 2px;
 }
@@ -46,17 +46,17 @@ padding: 12px;
 
 
 .cblock input[type="text"], .cblock select, .cblock textarea{
-    background-color: var(--backblue);
-    border: 2px solid var(--deep);
+    background-color: var(--blue-600);
+    border: 2px solid var(--fontcolor-300);
     border-radius: 4px;
-    color: var(--light);
+    color: var(--fontcolor-100);
     font-family: var(--font2);
     font-size: 18px;
     height: 26px;
 
 }
 .cblock input[type="text"]:focus, .cblock select:focus, .cblock textarea:focus{
-     outline: 2px solid var(--tertiary);
+     outline: 2px solid var(--tertiary-300);
 }
 
 
@@ -104,19 +104,19 @@ padding: 12px;
     
     text-align: center;
 
-    background-color: var(--light);
-    border: 3px solid var(--medium);
+    background-color: var(--fontcolor-100);
+    border: 3px solid var(--fontcolor-200);
     border-radius: 4px;
-    color: var(--dark);
+    color: var(--fontcolor-600);
 
     padding: 2px 6px;
     width: 50%;
 }
 
 .visibt input[type="radio"]:checked + label{
-    background-color: var(--tertiary);
-    border-color:var(--deeptert);
-    color: var(--light);
+    background-color: var(--tertiary-300);
+    border-color:var(--tertiary-400);
+    color: var(--fontcolor-100);
     font-weight: bold;
 }
 .visibt input {
@@ -128,8 +128,8 @@ display: none;
 
 
 .tag-picker{
- background-color: var(--backblue);
-    border: 2px solid var(--deep);
+ background-color: var(--blue-600);
+    border: 2px solid var(--fontcolor-300);
     border-radius: 4px;
 
     width: 90%;
@@ -152,18 +152,18 @@ display: none;
     width: auto;
     margin: 0;
     padding: 4px 8px;
-    border: 2px solid var(--dark);
+    border: 2px solid var(--fontcolor-600);
     border-radius: 14px;
     background: var(--secondary);
-    color: var(--light);
+    color: var(--fontcolor-100);
     font-family: var(--font1);
     font-size: 16px;
 }
 
 .tag-picker input:checked + label{
-    background: var(--tertiary);
-    border-color: var(--deeptert);
-    color: var(--light);
+    background: var(--tertiary-300);
+    border-color: var(--tertiary-400);
+    color: var(--fontcolor-100);
     font-weight: bold;
 }
 
@@ -192,10 +192,10 @@ display: none;
 .botoes-form button{
 font-size: 22px;
 font-family: var(--font1);
-color: var(--light);
+color: var(--fontcolor-100);
 
-background-color: var(--tertiary);
-border: 3px solid  var(--deeptert);
+background-color: var(--tertiary-300);
+border: 3px solid  var(--tertiary-400);
 border-radius: 18px;
 padding: 8px 40px;
 }
@@ -216,9 +216,9 @@ padding: 8px 40px;
 display: block;
 
 background: var(--secondary);
-border: 2px solid var(--deep);
+border: 2px solid var(--fontcolor-300);
 border-radius: 10px;
-color: var(--light);
+color: var(--fontcolor-100);
 
 width: 94%;
 height:280px;
@@ -227,12 +227,12 @@ margin: 0 auto 12px auto;
 padding: 8px 12px;
 }
 .imgqd{
-     border: 2px solid var(--deep);
+     border: 2px solid var(--fontcolor-300);
     border-radius: 12px;
     width: 164px;
     height: 75%;
     
-    background-color: var(--dark);
+    background-color: var(--fontcolor-600);
 }
 
 #cover{
