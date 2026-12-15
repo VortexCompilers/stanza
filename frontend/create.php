@@ -87,12 +87,12 @@ require_once __DIR__ . '/../backend/create_form.php';
     <div class="cblock">
         
             <label for="title"><?= translator('editor_title') ?></label>
-            <input type="text" id="title" name="title">
+            <input type="text" id="title" name="title" placeholder="Title of your post...">
 
 
 
             <label for="desc"><?= translator('editor_description') ?></label>
-            <textarea id="desc" name="desc"></textarea>
+            <textarea id="desc" name="desc" placeholder="Describe your story, give some instructions and warnings..."></textarea>
 
 
 

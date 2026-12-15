@@ -4,7 +4,7 @@ html,
 body {
     margin: 0;
     min-height: 100%;
-    background: var(--blue-500);
+    background: var(--blue-400);
 }
 form{
     width: 100%;
@@ -117,9 +117,9 @@ font-family: var(--font2);
     z-index: 6;
     display: none; 
     position: fixed;
-    scrollbar-width:thin;
     overflow: auto;
-
+    scrollbar-width: thin;
+    scrollbar-color: var(--tertiary-500) var(--fontcolor-600);
 
     top: 50%;
     left: 50%;
@@ -170,14 +170,15 @@ font-family: var(--font2);
     border:1px solid var(--fontcolor-300);
     border-radius: 4px;
     padding:0.8%;
+    outline: none;
 
     max-width: 88%;
 
-    font-family: var(--font2);
+    font-family: var(--font1);
     font-size: 18px;
 }
 .bar textarea:focus, .bar input:focus , .bar select:focus{
-    outline: 2px solid var(--tertiary-300);
+    border-color: var(--tertiary-300);
 }
 
 
@@ -219,7 +220,7 @@ font-family: var(--font2);
    margin: 0;
     color: var(--fontcolor-200);
 
-    font-family: var(--font1);
+    font-family: var(--font2);
     font-weight: normal;
     font-size: 20px;
     text-align: left;
@@ -247,13 +248,14 @@ font-family: var(--font2);
 }
 .visibt input[type="radio"]:checked + label{
     background-color: var(--tertiary-300);
-    border-color:rgb(24, 52, 155);
+    border-color:var(--tertiary-400);
     color: var(--fontcolor-100);
-    font-weight: bold;
 }
 .visibt input[type="radio"]{
     display: none;
 }
+
+
 
 .tag-picker{
     display: flex;
@@ -262,6 +264,7 @@ font-family: var(--font2);
     margin: 2px 0 12px 0;
     max-height: 120px;
     overflow-y: auto;
+    scrollbar-width: thin;
 
    
 }
@@ -283,9 +286,9 @@ font-family: var(--font2);
 
 .tag-picker input:checked + label{
     background-color: var(--tertiary-300);
-    border-color: rgb(24, 52, 155);
+    border-color: var(--tertiary-400);
     color: var(--fontcolor-100);
-    font-weight: bold;
+    font-weight: normal;
 }
 
 
@@ -347,6 +350,8 @@ font-family: var(--font2);
 .bar {
     display: block;
     border-radius: 0;
+    border-left: none;
+    border-right: none;
     overflow: auto;
     overflow-x: hidden;
     left: -248px;
@@ -365,7 +370,7 @@ font-family: var(--font2);
 
 h2{
     display: block;
-    font-style: italic;
+    font-family: var(--font2);
 }
 
 .bar .img{
@@ -388,7 +393,8 @@ max-height: 100%;
 
 .bar h2{ 
      font-size: 18px;
-    margin: 8px 0 2px 0;
+     margin: 8px 0 2px 0;
+
     }
 
 .bar select{

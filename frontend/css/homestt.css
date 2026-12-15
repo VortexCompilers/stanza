@@ -38,7 +38,7 @@ margin: 8px;
     padding: 2px;
     font-size: 14px;
     font-weight: bold;
-    color: aliceblue;
+    color: var(--fontcolor-100);
     background-color:  var(--tertiary-300);
     border: 0px;
     border-radius: 4px;
@@ -180,7 +180,7 @@ text-decoration: none;
 
 
 .Bsection .carousel{
-   scrollbar-color:var(--backblue) var(--fontcolor-600);
+   scrollbar-color:var(--blue-500) var(--fontcolor-600);
 }
 
 
@@ -188,7 +188,7 @@ text-decoration: none;
 {   
     .searchsec{
         margin: 16px 0;
-        width: 96%;
+        width: 98%;
     }
 
     .searchsec input[type="search"]{
@@ -196,6 +196,7 @@ text-decoration: none;
     }
     .searchsec button[type="submit"]{
         width: 6%;
+        min-width: 54px;
     }
 
     h1{

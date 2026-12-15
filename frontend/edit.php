@@ -98,7 +98,6 @@ require_once __DIR__ . '/../backend/edit.php';
     <!-- Content language: each option stays in its own language, not translated -->
     <h2><?= translator('editor_language') ?></h2>
         <select id="language" name="language">
-            <option value=""><?= translator('editor_language_placeholder') ?></option>
             <option value="enus" <?= $text['language'] === 'enus' ? 'selected' : '' ?>>English</option>
             <option value="ptbr" <?= $text['language'] === 'ptbr' ? 'selected' : '' ?>>Português</option>
             <option value="es"   <?= $text['language'] === 'es'   ? 'selected' : '' ?>>Español</option>

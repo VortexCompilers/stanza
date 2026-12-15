@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(30, 51, 114);
+    background-color:var(--primary);
 }
 
 
@@ -14,13 +14,13 @@ form{
 main h1{
     margin: 18px 0 6px 24px;
     font-family: var(--font2);
-    color: var(--fontcolor-100);
+    color: var(--fontcolor-300);
 }
 
-.cblock{
-background: var(--secondary);
-border: 2px solid var(--fontcolor-300);
-border-radius: 10px;
+.cblock, .imgblock{
+background: var(--primary);
+border: 2px solid var(--fontcolor-200);
+border-radius: 8px;
 
 width: 94%;
 
@@ -30,14 +30,12 @@ padding: 12px;
 
 
 
-
-
 .cblock label, .imgblock label{
     display: block;
 
     font-family: var(--font2);
     font-size: 20px;
-    color: var(--fontcolor-100);
+    color: var(--fontcolor-400);
 
     margin:10px 0px 4px 2px;
 }
@@ -46,17 +44,17 @@ padding: 12px;
 
 
 .cblock input[type="text"], .cblock select, .cblock textarea{
-    background-color: var(--blue-600);
-    border: 2px solid var(--fontcolor-300);
-    border-radius: 4px;
-    color: var(--fontcolor-100);
-    font-family: var(--font2);
+    background-color: var(--fontcolor-100);
+    border: 2px solid var(--fontcolor-200);
+    border-radius: 2px;
+    color: var(--fontcolor-700);
+    font-family: var(--font1);
     font-size: 18px;
     height: 26px;
-
+    outline: 0;
 }
 .cblock input[type="text"]:focus, .cblock select:focus, .cblock textarea:focus{
-     outline: 2px solid var(--tertiary-300);
+     border-color: var(--tertiary-300);
 }
 
 
@@ -66,17 +64,26 @@ padding: 12px;
 }
 
 .cblock select{
-    font-weight: bold;
+    font-weight: normal;
     display: inline;
     width: 48%;
     height: 32px;
+}
+.cblock select:hover{
+    background-color: var(--fontcolor-200);
+}
+.cblock select:focus{
+    background-color: var(--primary);
+}
+.cblock select option:first-of-type{
+    background-color: var(--fontcolor-600);
+    color: var(--fontcolor-100);
 }
 
 .cblock textarea{
     min-height: 128px;
     width: 90%;
-    resize: none;
-    
+    resize: none;   
 }
 
 
@@ -105,7 +112,7 @@ padding: 12px;
     text-align: center;
 
     background-color: var(--fontcolor-100);
-    border: 3px solid var(--fontcolor-200);
+    border: 2px solid var(--fontcolor-200);
     border-radius: 4px;
     color: var(--fontcolor-600);
 
@@ -117,7 +124,6 @@ padding: 12px;
     background-color: var(--tertiary-300);
     border-color:var(--tertiary-400);
     color: var(--fontcolor-100);
-    font-weight: bold;
 }
 .visibt input {
 display: none;
@@ -128,8 +134,8 @@ display: none;
 
 
 .tag-picker{
- background-color: var(--blue-600);
-    border: 2px solid var(--fontcolor-300);
+ background-color: var(--primary);
+    border: 2px solid var(--fontcolor-200);
     border-radius: 4px;
 
     width: 90%;
@@ -139,6 +145,7 @@ display: none;
     gap: 6px;
 
     overflow: auto;
+    scrollbar-width: thin;
 
     margin: 4px 0 14px 0;
     padding: 4px;
@@ -152,19 +159,23 @@ display: none;
     width: auto;
     margin: 0;
     padding: 4px 8px;
-    border: 2px solid var(--fontcolor-600);
+    border: 2px solid var(--fontcolor-300);
     border-radius: 14px;
-    background: var(--secondary);
-    color: var(--fontcolor-100);
+    background: var(--primary);
+    color: var(--fontcolor-600);
     font-family: var(--font1);
     font-size: 16px;
 }
+
+.tag-picker label:hover{
+    background-color: var(--fontcolor-200);
+}
+
 
 .tag-picker input:checked + label{
     background: var(--tertiary-300);
     border-color: var(--tertiary-400);
     color: var(--fontcolor-100);
-    font-weight: bold;
 }
 
 
@@ -176,7 +187,7 @@ display: none;
 
 
 .cblock p{
-    color: rgb(255, 144, 144);
+    color: rgb(184, 91, 91);
 }
 
 
@@ -211,28 +222,20 @@ padding: 8px 40px;
 
 
 
-
 .imgblock{
-display: block;
+    display: block;
+    color: var(--fontcolor-500);
+    height:280px;
 
-background: var(--secondary);
-border: 2px solid var(--fontcolor-300);
-border-radius: 10px;
-color: var(--fontcolor-100);
-
-width: 94%;
-height:280px;
-
-margin: 0 auto 12px auto;
-padding: 8px 12px;
+    margin: 0 auto 12px auto;
+    padding: 8px 12px;
 }
 .imgqd{
-     border: 2px solid var(--fontcolor-300);
-    border-radius: 12px;
+    border: 1px solid var(--fontcolor-200);
+    border-radius: 4px 16px;
     width: 164px;
     height: 75%;
-    
-    background-color: var(--fontcolor-600);
+    margin-bottom: 8px;
 }
 
 #cover{
