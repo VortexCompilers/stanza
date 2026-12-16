@@ -93,8 +93,8 @@ body{
 
     background:var(--primary);
     border-top: 3px solid var(--fontcolor-200);
-    border-radius: 32px 32px 0 0;
-    box-shadow: 0px -24px 48px var(--fontcolor-600);
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0px -24px 48px var(--fontcolor-300);
     box-sizing: border-box;
 
 }
@@ -196,20 +196,21 @@ body{
 {   
 
     .filterpop{
-        top: 128px;
-        left: 64%;
-
+        top: 124px;
+        right: 0;
         width: 540px;
+        max-height: none;
         border: 2px var(--fontcolor-200) solid;
+        border-radius: 0;
+        border-top: 0;
         box-shadow: none;
     }
+    .filterpop{margin-left: 12px;}
     .filterpop h2{
         margin: 8px 0 2px 4px;
     }
-
-    
     .rdbt label:hover{
-        background-color: var(--fontcolor-300);
+        background-color: var(--fontcolor-200);
     }
 
 

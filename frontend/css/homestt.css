@@ -4,8 +4,19 @@ background-color: var(--primary);
 
 
 /* Mobile Search */
+.searchback{
+    width: 100%;
+    height: 54px;
+    background-color: var(--primary);
+    position: sticky;
+    top: 54px;
+    z-index: 4;
+    align-content: center;
+
+}
 .searchsec{
-margin: 8px;
+    margin: 8px;
+
 }
 
 .search{
@@ -185,12 +196,13 @@ text-decoration: none;
 
 
 @media (min-width: 800px)
-{   
+{   .searchback{
+      top: 64px;
+    }
     .searchsec{
         margin: 16px 0;
-        width: 98%;
+        width: 99%;
     }
-
     .searchsec input[type="search"]{
         width: 94%;
     }

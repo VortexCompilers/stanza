@@ -28,7 +28,7 @@ margin: 54px 0 0 0;
 
     font-family: var(--font2);
 }
-    .navbt:hover{ background-color: var(--blue-500);}
+    .navbt:hover{ background-color: var(--blue-700);}
 
 
     nav a {
@@ -50,7 +50,7 @@ margin: 54px 0 0 0;
         border: none;
          }
     nav a:first-child .navbt:hover{
-        background-color: var(--tertiary-400);
+        background-color: var(--tertiary-500);
     }
 
     nav br{

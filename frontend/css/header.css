@@ -74,17 +74,20 @@ header .Lbup a:last-child{
     background-color: var(--tertiary-300);
 }
 
-
+/*profile acess */
 header .bup .pfp{
     align-self: center;
-    align-content: center;
-    text-align: center;
     width: 42px;
     height: 42px;
+    border-radius: 50%;
+    border: 2px solid var(--fontcolor-300);
+    overflow: hidden;
+
 }
 header .bup .pfp img{
-    max-width: 100%;
-    border-radius: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 

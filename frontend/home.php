@@ -48,13 +48,14 @@ require_once __DIR__ . '/../backend/home.php';
 
 <main>
 
-<div class="searchsec">
-<form action="search.php" class="search">
-     <input type="search" placeholder="<?= translator('home_search_placeholder') ?>" name="search">
-       <button type="submit"><?= translator('action_search') ?></button>
-    </form>
+<div class="searchback">
+    <div class="searchsec">
+        <form action="search.php" class="search">
+            <input type="search" placeholder="<?= translator('home_search_placeholder') ?>" name="search">
+            <button type="submit"><?= translator('action_search') ?></button>
+        </form>
+    </div>
 </div>
-
 
         <h1><?= translator('home_recently_viewed') ?></h1>
 

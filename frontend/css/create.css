@@ -12,7 +12,7 @@ form{
 }
 
 main h1{
-    margin: 18px 0 6px 24px;
+    margin: 12px 0 2px 24px;
     font-family: var(--font2);
     color: var(--fontcolor-300);
 }
@@ -134,7 +134,7 @@ display: none;
 
 
 .tag-picker{
- background-color: var(--primary);
+     background-color: var(--fontcolor-100);
     border: 2px solid var(--fontcolor-200);
     border-radius: 4px;
 
@@ -187,7 +187,7 @@ display: none;
 
 
 .cblock p{
-    color: rgb(184, 91, 91);
+    color: rgb(174, 57, 57);
 }
 
 
@@ -206,8 +206,8 @@ font-family: var(--font1);
 color: var(--fontcolor-100);
 
 background-color: var(--tertiary-300);
-border: 3px solid  var(--tertiary-400);
-border-radius: 18px;
+border: 2px solid  var(--tertiary-400);
+border-radius: 24px;
 padding: 8px 40px;
 }
 
