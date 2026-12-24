@@ -1,12 +1,12 @@
 <?php
 /*
   DECLARATION OF ARTIFICIAL INTELLIGENCE USE
-Tool: ChatGPT
+Tool: ChatGPT, Claude
 Stage: Development
 
 Purpose: Assistance in the development and understanding of JavaScript,
 as well as the identification and correction of bugs related to margins, padding, 
-positioning, and other aspects of CSS.
+positioning, responsiveness and other aspects of CSS.
 
 Validation: Code analyzed, adapted, and tested by the student.
 
@@ -39,14 +39,16 @@ require_once __DIR__ . '/../backend/edit.php';
 
 
 <!-- Web bar -->
+<div class="mainoverlay"></div>
 
 <div class="bar">
 
-
-       <a href="read.php?id=<?= $id ?>" id="exitarrow">←</a>
-       <button type="button" id="fecharBar">✕</button>
-
-
+    <div class="barhead">
+        <a href="read.php?id=<?= $id ?>" id="exitarrow">←</a>
+        <h1><?= translator('action_edit') ?></h1>
+        <button type="button" id="fecharBar">✕</button>
+    </div>
+    
     <div class="img">
         <?php if ($text['cover_image']): ?>
             <img src="img/uploads/<?= htmlspecialchars($text['cover_image']) ?>"
@@ -190,15 +192,23 @@ require_once __DIR__ . '/../backend/edit.php';
 
 <script>
     const bar = document.querySelector(".bar");
+    const overlay = document.querySelector('.mainoverlay');
      const abrir = document.querySelector("#abrirBar");
     const fechar = document.querySelector("#fecharBar");
 
     fechar.addEventListener("click", function() {
         bar.style.display = "none";
+        overlay.style.display = "none";  
     });
 
     abrir.addEventListener("click", function() {
         bar.style.display = "block";
+        overlay.style.display = "block";
+    });
+
+    overlay.addEventListener("click", function() {
+       bar.style.display = "none";  
+       overlay.style.display = "none"; 
     });
 </script>
 

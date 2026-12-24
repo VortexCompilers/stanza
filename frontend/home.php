@@ -86,8 +86,8 @@ require_once __DIR__ . '/../backend/home.php';
     </div>
 
 
+    <!--
         <h1><?= translator('home_explore_by') ?></h1>
-
 
         <div class="Csection">
             <div class="card">
@@ -103,15 +103,12 @@ require_once __DIR__ . '/../backend/home.php';
                 <a href="OUTRO LINK"> o </a>
             </div>
         </div>
+    -->
 
 
-
-
-
-
-
-        <div class="Bsection">
+      <!--  <div class="Bsection">
         <p>STANZA <span style="color: var(--tertiary); font-weight: normal;"><?= translator('home_tops') ?></span></p>
+                            -->
 
         <h1><?= translator('home_most_viewed') ?></h1>
 
@@ -198,7 +195,8 @@ require_once __DIR__ . '/../backend/home.php';
 
             </div>
         </div>
-</div>
+
+  <!-- </div> -->
 
 
 

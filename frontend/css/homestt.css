@@ -7,10 +7,11 @@ background-color: var(--primary);
 .searchback{
     width: 100%;
     height: 54px;
-    background-color: var(--primary);
+    backdrop-filter: blur(2px);
+    border-bottom: 2px solid #f0f8ff80;
     position: sticky;
     top: 54px;
-    z-index: 4;
+    z-index: 3;
     align-content: center;
 
 }
@@ -40,6 +41,7 @@ background-color: var(--primary);
 .searchsec input[type="search"]:focus{
     outline:none;
     border-color: var(--tertiary-300);
+    box-shadow: 1px 1px 6px var(--tertiary-100);
 }
 
 
@@ -111,10 +113,8 @@ h1{
     scroll-behavior:smooth;
 
     scrollbar-width:thin;
-   scrollbar-color:var(--fontcolor-200) var(--fontcolor-100);
-   
+    scrollbar-color:var(--fontcolor-200) var(--primary);
 }
-
 
 /* Categories Section (Fast Access) */
 
@@ -198,6 +198,9 @@ text-decoration: none;
 @media (min-width: 800px)
 {   .searchback{
       top: 64px;
+    }
+    .search{
+        margin: 0 auto 0 16px;
     }
     .searchsec{
         margin: 16px 0;

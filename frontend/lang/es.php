@@ -18,6 +18,7 @@ $strings = [
     // Shared actions (buttons and links reused across screens)
     // ------------------------------------------------------------
     'action_save'            => 'Guardar',
+    'action_read'            => 'Leer',
     'action_cancel'          => 'Cancelar',
     'action_edit'            => 'Editar',
     'action_delete'          => 'Eliminar',

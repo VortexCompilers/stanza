@@ -31,10 +31,13 @@ require_once __DIR__ . '/../backend/profile.php';
 
             <div class="topinf">
                 <div class="pfp">
-                  <?php if (!empty($user['avatar_image'])): ?>
+                  <!-- obs!!! <?php if (!empty($user['avatar_image'])): ?>
                   <img src="img/uploads/<?= htmlspecialchars($user['avatar_image']) ?>"
                   alt="<?= htmlspecialchars($user['name']) ?>">
                   <?php endif; ?>
+                  -->
+
+                  <img src="img/uploads/4b341035f3aa1982.jpg">
 
                 </div>
 

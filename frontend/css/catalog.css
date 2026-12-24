@@ -43,11 +43,9 @@ body{
     border-color: var(--tertiary-300);
 }
 
-
-
 .filtersec a{
 
- font-size: 12px;
+    font-size: 12px;
     font-family: var(--font1);
     color: var(--fontcolor-100);
    
@@ -77,7 +75,33 @@ body{
     cursor:pointer;
 }
 
+/* overlay blue */
+.mainoverlay{
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 7;
+    background: #0000001a;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+#exitpopup{
+    overflow: visible;
+    position:absolute;
+    top: -54px;
+    right: 0;
+    margin: 0 12px 0 0 ;
+    
+    width: 32px;
+    height: 32px;
 
+    align-content: center;
+    text-align: center;
+    font-size: 18px;
+    background:#86c9ff65;
+    border: 2px solid var(--fontcolor-100);
+    border-radius: 18px; 
+}
 
 /* Pop up */
 .filterpop{
@@ -85,7 +109,6 @@ body{
     display: none;
     width: 100%;
     max-height: min(520px, calc(100vh - 150px));
-    overflow-y: auto;
     position:absolute;
 
     margin: 0;
@@ -94,7 +117,7 @@ body{
     background:var(--primary);
     border-top: 3px solid var(--fontcolor-200);
     border-radius: 24px 24px 0 0;
-    box-shadow: 0px -24px 48px var(--fontcolor-300);
+    box-shadow: 0px -16px 32px var(--fontcolor-200);
     box-sizing: border-box;
 
 }
@@ -109,7 +132,7 @@ body{
 
 .filtercontent{
     width: 96%;
-    margin: 0 auto 16px auto;
+    margin: 0 auto 24px auto;
 
 }
 
@@ -205,6 +228,13 @@ body{
         border-top: 0;
         box-shadow: none;
     }
+    .mainoverlay{
+        visibility: hidden;
+    }
+    #exitpopup{
+        display: none;
+    }
+
     .filterpop{margin-left: 12px;}
     .filterpop h2{
         margin: 8px 0 2px 4px;

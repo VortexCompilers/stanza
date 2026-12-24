@@ -48,12 +48,16 @@ require_once __DIR__ . '/../backend/read.php';
 <main>
 
 
-<div class="bar"> 
+<div class="mainoverlay"></div>
 
+<div class="bar">
+
+    <div class="barhead">
+        <a href="read.php?id=<?= $id ?>" id="exitarrow">←</a>
+        <h1><?= translator('action_read') ?></h1>   
+        <button type="button" id="fecharBar">✕</button>
+    </div>
         
-       <a href="home.php" id="exitarrow">←</a>
-       <button class="fecha" id="fecharBar">✕</button>
-
         <div class="fsec">
                 <div class="img"> 
         <?php if ($text['cover_image']): ?>
@@ -161,21 +165,25 @@ require_once __DIR__ . '/../backend/read.php';
 
 <script>
     const bar = document.querySelector(".bar");
+    const overlay = document.querySelector('.mainoverlay');
      const abrir = document.querySelector("#abrirBar");
     const fechar = document.querySelector("#fecharBar");
 
     fechar.addEventListener("click", function() {
         bar.style.display = "none";
+        overlay.style.display = "none";  
     });
-    
+
     abrir.addEventListener("click", function() {
         bar.style.display = "block";
+        overlay.style.display = "block";
     });
 
-
-
+    overlay.addEventListener("click", function() {
+       bar.style.display = "none";  
+       overlay.style.display = "none"; 
+    });
 </script>
-
 
 
 

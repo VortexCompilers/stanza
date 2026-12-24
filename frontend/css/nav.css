@@ -3,7 +3,7 @@ display: none;
 position: fixed;
 
 background: var(--secondary);
-z-index: 3;
+z-index: 5;
 
 width: 100%;
 height:72%;

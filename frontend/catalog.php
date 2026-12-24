@@ -47,16 +47,14 @@ require_once __DIR__ . '/../backend/catalog.php';
 <form action="catalog.php" method="get">
     <input type="search" name="search" value="<?= htmlspecialchars($query) ?>" placeholder="<?= translator('catalog_search_placeholder') ?>" aria-label="<?= translator('action_search') ?>">
 
-
-    
-
-       <a id="abrirPop">Ⴤ <?= translator('action_filter') ?></a>
-
+    <a id="abrirPop">Ⴤ <?= translator('action_filter') ?></a>
     <button type="submit"><?= translator('action_search') ?></button>
 
 
+    <div class="mainoverlay"></div>
 
           <div class="filterpop">
+            <a id="exitpopup">✖</a>
           <h1><?= translator('catalog_filter_title') ?></h1>
 
             <div class="filtercontent">
@@ -156,21 +154,35 @@ require_once __DIR__ . '/../backend/catalog.php';
 
 
 <script>
-    const filter = document.querySelector(".filterpop");
-     const abrir = document.querySelector("#abrirPop");
+const filter = document.querySelector(".filterpop");
+const abrir = document.querySelector("#abrirPop");
+const overlay = document.querySelector(".mainoverlay");
+const popexit = document.querySelector("#exitpopup")
 
+abrir.addEventListener("click", function() {
+    if (filter.style.display == "block") {
+        filter.style.display = "none";
+        overlay.style.display = "none";
+        abrir.textContent = "Ⴤ <?= translator('action_filter') ?>";
     
-    abrir.addEventListener("click", function() {
-        if(filter.style.display == "block"){
-            filter.style.display = "none";
-            abrir.textContent = "Ⴤ <?= translator('action_filter') ?>"
-        }else{
-            filter.style.display = "block"
-            abrir.textContent = "✖ <?= translator('action_filter') ?>"
-        }
+    } else {
+        filter.style.display = "block";
+        overlay.style.display = "block";
+        abrir.textContent = "✖ <?= translator('action_filter') ?>";
+    }
+});
 
-         
-    });
+overlay.addEventListener("click", function() {
+    filter.style.display = "none";
+    overlay.style.display = "none";
+    abrir.textContent = "Ⴤ <?= translator('action_filter') ?>";
+});
+exitpopup.addEventListener("click", function() {
+    filter.style.display = "none";
+    overlay.style.display = "none";
+    abrir.textContent = "Ⴤ <?= translator('action_filter') ?>";
+});
+
 </script>
 
 

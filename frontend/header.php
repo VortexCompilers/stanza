@@ -6,7 +6,7 @@
 </a>
 <div class="bup">
 
-<a href="profile.php"><div class="pfp"> <img src="img/default.jpg"> </div></a>
+<a href="profile.php"><div class="pfp"> <img src="img/uploads/4b341035f3aa1982.jpg"> </div></a>
 
 </div>
 </header>
