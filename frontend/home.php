@@ -7,7 +7,7 @@ Stage: Development
 Purpose: Turning the "Recently viewed" carousel from static mockup markup
          into a PHP loop over $recently_viewed (backend/home.php), mirroring
          the "Most viewed" block and escaping output with htmlspecialchars()
-         (issue #43).
+         (issue #43); Adding Javascript for interactive Save button in post.
 Validation: Hit the page over curl with a logged-in session cookie and with
             no cookie; compared the rendered <a href="read.php?id=..."> rows
             against the reading_logs/texts data returned by the backend
@@ -31,22 +31,18 @@ require_once __DIR__ . '/../backend/home.php';
     <link rel="stylesheet" href="css/homestt.css">
     <link rel="stylesheet" href="css/post.css">
   <link rel="stylesheet" href="css/header.css">
-  <link rel="stylesheet" href="css/nav.css">
-
+ <script src="js/savebt.js" defer></script>
   
  <link rel="icon" type="image/png" href="img/logo.png">
-
     <title>Stanza</title>
 </head>
 <body>
 
 
 <?php include 'header.php'; ?>
-<?php include 'nav.php'; ?>
-
-
 
 <main>
+
 
 <div class="searchback">
     <div class="searchsec">
@@ -57,9 +53,9 @@ require_once __DIR__ . '/../backend/home.php';
     </div>
 </div>
 
-        <h1><?= translator('home_recently_viewed') ?></h1>
+<h1><?= translator('home_recently_viewed') ?> </h1>
 
-<div class="carousel-wrapper">
+    <div class="carousel-wrapper">
         <div class="carousel"> 
                 <?php foreach ($recently_viewed as $text): ?>
                     <div class="post">
@@ -76,7 +72,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2><?= htmlspecialchars($text['category']) ?></h2>
                             <div class="postfooter">
                                 <h3><?= (int) $text['read_count'] ?> <?= translator('views') ?></h3>
-                                <button>&#9661</button>
+                                 <button><i class="bi bi-bookmark"></i></button>
                             </div>
                         </div>
                     </div>
@@ -129,7 +125,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2><?= htmlspecialchars($text['category']) ?></h2>
                             <div class="postfooter">
                                 <h3><?= (int) $text['read_count'] ?> <?= translator('views') ?></h3>
-                                <button>&#9661</button>
+                                <button><i class="bi bi-bookmark"></i></button>
                             </div>
                         </div>
                     </div>
@@ -158,7 +154,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2><?= htmlspecialchars($text['category']) ?></h2>
                             <div class="postfooter">
                                 <h3><?= (int) $text['favorites'] ?> <?= translator('favorites') ?></h3>
-                                <button>&#9661</button>
+                                 <button><i class="bi bi-bookmark"></i></button>
                             </div>
                         </div>
                     </div>
@@ -187,7 +183,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2><?= htmlspecialchars($text['category']) ?></h2>
                             <div class="postfooter">
                                 <h3><?= (int) $text['read_count'] ?> <?= translator('views') ?></h3>
-                                <button>&#9661</button>
+                                 <button><i class="bi bi-bookmark"></i></button>
                             </div>
                         </div>
                     </div>
@@ -225,7 +221,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2>Book</h2>
                           <div class="postfooter">  
                             <h3>232 views</h3>
-                            <button>&#9661</button>
+                             <button><i class="bi bi-bookmark"></i></button>
                           </div>
                         </div>
                     </div>
@@ -239,7 +235,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2>Book</h2>
                           <div class="postfooter">  
                             <h3>232 views</h3>
-                            <button>&#9661</button>
+                             <button><i class="bi bi-bookmark"></i></button>
                           </div>
                         </div>
                     </div>
@@ -253,7 +249,7 @@ require_once __DIR__ . '/../backend/home.php';
                             <h2>Book</h2>
                           <div class="postfooter">  
                             <h3>232 views</h3>
-                            <button>&#9661</button>
+                             <button><i class="bi bi-bookmark"></i></button>
                           </div>
                         </div>
                     </div>
@@ -262,11 +258,8 @@ require_once __DIR__ . '/../backend/home.php';
 
                     
         </div>
-</div>
-
-
+    </div>
 </main>
-
 
 
 <script type="module">

@@ -26,7 +26,6 @@ require_once __DIR__ . '/../backend/create_form.php';
    <link rel="stylesheet" href="css/color.css">
     <link rel="stylesheet" href="css/create.css">
  <link rel="stylesheet" href="css/header.css">
- <link rel="stylesheet" href="css/nav.css">
 
 
  <link rel="icon" type="image/png" href="img/logo.png">
@@ -36,8 +35,6 @@ require_once __DIR__ . '/../backend/create_form.php';
 <body>
 
 <?php include 'header.php'; ?>
-<?php include 'nav.php'; ?>
-
 
 
 

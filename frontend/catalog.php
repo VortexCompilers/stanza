@@ -21,20 +21,19 @@ require_once __DIR__ . '/../backend/catalog.php';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/color.css">
+    <link rel="stylesheet" href="css/color.css">
     <link rel="stylesheet" href="css/catalog.css">
     <link rel="stylesheet" href="css/post.css">
-  <link rel="stylesheet" href="css/header.css">
-  <link rel="stylesheet" href="css/nav.css">
-
- <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="css/header.css">
+     <script src="js/savebt.js" defer></script>
+    <link rel="icon" type="image/png" href="img/logo.png">
     <title>Stanza</title>
 </head>
 <body>
 
 
 <?php include 'header.php'; ?>
-<?php include 'nav.php'; ?>
+
 
 
 
@@ -137,7 +136,7 @@ require_once __DIR__ . '/../backend/catalog.php';
                         <h2><?= htmlspecialchars($text['tags'] ?: $text['category']) ?></h2>
                         <div class="postfooter">
                             <h3><?= (int) $text['read_count'] ?> <?= translator('views') ?></h3>
-                            <button>&#9661;</button>
+                               <button><i class="bi bi-bookmark"></i></button>
                         </div>
                     </div>
                 </div>

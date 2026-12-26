@@ -24,22 +24,16 @@ require_once __DIR__ . '/../backend/read.php';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <link rel="stylesheet" href="css/color.css">
+    <link rel="stylesheet" href="css/color.css">
     <link rel="stylesheet" href="css/edit.css">
-   <link rel="stylesheet" href="css/header.css">
-   
+    <link rel="stylesheet" href="css/header.css">
+
  <link rel="icon" type="image/png" href="img/logo.png">
  <title>Stanza</title>
-<style>
-    html, body{ background: var(--backblue);}
-</style>
+
 </head>
 <body>
-
-
 <?php include 'header.php'; ?>
-
-
 
 <!-- Web Bar -->
 
@@ -51,13 +45,15 @@ require_once __DIR__ . '/../backend/read.php';
 <div class="mainoverlay"></div>
 
 <div class="bar">
+ 
 
     <div class="barhead">
         <a href="read.php?id=<?= $id ?>" id="exitarrow">←</a>
         <h1><?= translator('action_read') ?></h1>   
         <button type="button" id="fecharBar">✕</button>
     </div>
-        
+ 
+ <div class="barcontent">
         <div class="fsec">
                 <div class="img"> 
         <?php if ($text['cover_image']): ?>
@@ -103,7 +99,7 @@ require_once __DIR__ . '/../backend/read.php';
             </div>
 
 
-
+  </div>
 </div> 
 
 

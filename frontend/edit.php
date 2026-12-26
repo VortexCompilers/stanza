@@ -23,12 +23,14 @@ require_once __DIR__ . '/../backend/edit.php';
    <link rel="stylesheet" href="css/color.css">
     <link rel="stylesheet" href="css/edit.css">
    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/nav.css">
     <title>Stanza</title>
 </head>
 <body>
 
 
 <?php include 'header.php'; ?>
+<?php include 'nav.php'; ?>
 
 
 <main>
@@ -42,13 +44,14 @@ require_once __DIR__ . '/../backend/edit.php';
 <div class="mainoverlay"></div>
 
 <div class="bar">
-
     <div class="barhead">
         <a href="read.php?id=<?= $id ?>" id="exitarrow">←</a>
         <h1><?= translator('action_edit') ?></h1>
         <button type="button" id="fecharBar">✕</button>
     </div>
     
+
+<div class="barcontent">
     <div class="img">
         <?php if ($text['cover_image']): ?>
             <img src="img/uploads/<?= htmlspecialchars($text['cover_image']) ?>"
@@ -133,7 +136,7 @@ require_once __DIR__ . '/../backend/edit.php';
             onclick="return confirm('<?= translator('editor_confirm_delete') ?>');">🗑</a>
         </div>
 
-
+    </div>
 </div>
 <!-- Web bar end -->
 
